@@ -1,0 +1,82 @@
+# ===== EXCLUDE EVERYTHING EXCEPT CORE CODE =====
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pythonlibs/
+
+# Build outputs
+dist/
+.mastra/
+abis/
+artifacts/
+cache/
+deployments/
+test/
+
+# Entire folders not needed in public repo
+contracts/
+frontend/
+scripts/
+deployment/
+docs/
+attached_assets/
+src/triggers/
+
+# Environment and config
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Replit-specific
+.replit
+replit.md
+.cache/
+.upm/
+.config/
+.local/
+
+# All markdown files (docs on website)
+*.md
+
+# Misc temp/config files
+v2.txt
+main.py
+uv.lock
+tsconfig.json
+hardhat.config.cjs
+package-lock.json
+*.log
+*.tmp
+.nix-*
+
+# Bot - keep only nav_oracle.py
+bot/bot.py
+bot/bot_v5.py
+bot/bot_v6.py
+bot/bot_v7.py
+bot/*.json
+bot/requirements.txt
+
+# Trading bot - exclude tests, docs, scripts
+trading_bot/*.md
+trading_bot/*.sh
+trading_bot/*.ts
+trading_bot/test_*.py
+trading_bot/add_market_dates.py
+trading_bot/cleanup_stale_jobs.py
+trading_bot/deploy_multi_market.py
+
+# Mastra - exclude examples
+src/mastra/agents/exampleAgent.ts
+src/mastra/workflows/exampleWorkflow.ts
+src/mastra/tools/exampleTool.ts
